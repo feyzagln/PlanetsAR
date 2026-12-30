@@ -104,8 +104,7 @@ Android build almak için:
 
 ## Lisans
 
-Bu proje için ayrıca bir lisans dosyası tanımlanmamıştır. Kullanım ve dağıtım
-koşulları için proje sahibine başvurun.
+Bu proje için bir lisans dosyası tanımlanmamıştır. İstediğiniz gibi kullanabilirsiniz.
 
 Feyza Gülen 
 2023555402
